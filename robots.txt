@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mitchellosu.github.io/windowtintmckinney-site/sitemap.xml
+Sitemap: https://windowtintmckinney.com/sitemap.xml
